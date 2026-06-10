@@ -1,0 +1,11 @@
+﻿Marge nette (%),Croissance CA (%),Ratio de liquidité,Log(CA),ROA (%),BFR (M€),Var CA N-1/N-2 (%),Ratio Dette/FP,Trésorerie/CA,Secteur
+22.0,45.0,4.0,23.0,15.0,10.0,35.0,0.1,0.35,Technology
+18.0,35.0,3.5,22.0,12.0,8.0,28.0,0.15,0.3,Healthcare
+25.0,50.0,4.5,21.0,18.0,5.0,40.0,0.05,0.4,Communication Services
+16.0,30.0,3.2,24.0,11.0,15.0,25.0,0.2,0.28,Consumer Cyclical
+20.0,40.0,3.8,22.5,14.0,12.0,30.0,0.12,0.32,Financial Services
+14.0,25.0,3.0,20.0,10.0,20.0,22.0,0.25,0.25,Industrials
+28.0,55.0,5.0,19.5,20.0,3.0,45.0,0.08,0.45,Energy
+17.0,32.0,3.3,23.5,13.0,18.0,26.0,0.18,0.28,Real Estate
+21.0,42.0,4.2,21.5,16.0,7.0,32.0,0.1,0.38,Consumer Defensive
+19.0,38.0,3.6,22.0,13.5,14.0,28.0,0.15,0.3,Basic Materials

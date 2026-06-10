@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.npy
+*.zip
+*.pptx
+*.png
+archives/
+binome2_livrable/
+output/
+template/
